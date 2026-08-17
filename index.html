@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio — Ingeniería de Sistemas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <main>
+        <section id="inicio" class="hero">
+            <h1>Hola, soy Eduardo Gavancho</h1>
+            <p>Estudiante de Ingeniería de Sistemas</p>
+            <img class="foto-perfil" src="assets/foto-perfil.jpg" alt="Foto de perfil"><br>
+            <button class="boton" id="btn-ver-mas">Ver más</button>
+        </section>
+        <section id="sobre-mi" class="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <p>Me gusta mucho aprender y descrubrir</p>
+
+            <h3>Habilidades</h3>
+                <div class="habilidades-grid">
+                    <div class="categoria-habilidades">
+                        <h4>Desarrollo Web</h4>
+                        <ul>
+                            <li>HTML5 / CSS3 / JavaScript</li>
+                        </ul>
+                    </div>
+                    <div class="categoria-habilidades">
+                        <h4>Lenguajes de Programación</h4>
+                        <ul>
+                            <li>Python</li>
+                            <li>C</li>
+                        </ul>
+                    </div>
+                    <div class="categoria-habilidades">
+                        <h4>Bases de Datos y Herramientas</h4>
+                        <ul>
+                            <li>SQL</li>
+                            <li>Git & GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+            <h3>Contacto y Redes Sociales</h3>
+            <ul class="contacto-lista">
+                <li>Correo: eduardo@email.com</li>
+                <li>LinkedIn:Eduardo Gavancho</li>
+                <li>GitHub:Eduardo Gavancho</li>
+            </ul>
+        </section>
+        <section class="proyectos" id="proyectos">
+            <h2>Mis Proyectos</h2>
+            <div class="grid-proyectos"> <!-- Los proyectos se inyectan desde JS -->
+            </div>
+            </section>
+    </main>
+    <footer>
+        <p>© 2026 — Todos los derechos reservados</p> 
+    </footer> 
+    <script src="script.js"></script>
+</body>
+</html>
